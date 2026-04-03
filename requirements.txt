@@ -1,0 +1,14 @@
+FUNCTIONAL REQUIREMENTS - Contact Management CLI Application
+
+1. Store contact information including first name, last name, company, and job title
+2. Store zero or more phone numbers for each contact (each with a number and label)
+3. Store zero or more email addresses for each contact (each with an address and label)
+4. Search for contacts by various criteria (name, company, job title, phone, email, etc.)
+5. Add new contacts to the system
+6. Update existing contact information
+7. Delete existing contacts from the system
+8. Merge duplicate contacts into a single contact record
+9. Display/retrieve contact details
+10. Persist contact data (load and save contacts)
+11. Handle empty contact fields gracefully (optional phone numbers and emails)
+12. Provide a command-line interface for user interaction
